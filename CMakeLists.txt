@@ -3,6 +3,5 @@ project(project_2)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(project_2 main.cpp
-        wrv.cpp
-        wrv.h)
+add_executable(project_2 lab_2.cpp
+)

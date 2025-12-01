@@ -6,17 +6,17 @@
 using namespace std;
 
 double readX() {
-    double x;
+    double s;
     cout << "Enter x (domain [0.0; 0.04]): ";
-    cin >> x;
+    cin >> s;
 
     if (cin.fail()) {
         throw string("Input error: x is not a valid number.");
     }
-    if (x < 0.0 || x > 0.04) {
+    if (s < 0.0 || s > 0.04) {
         throw string("Domain error: x is out of range [0.0; 0.04].");
     }
-    return x;
+    return s;
 }
 
 double readEpsilon() {
